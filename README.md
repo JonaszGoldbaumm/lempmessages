@@ -54,6 +54,8 @@ Definicje obrazów znajdują się koleno w:
 - dla obrazu Nginx - [php Dockerfile](nginx-proxy/Dockerfile)
 - dla obrazu php - [nginx Dockerfile](phpend/Dockerfile)
 
+Aby definicje mogł skorzystać ze zbudowanych obrazów albo należy je umieścić w repozytorium z którego minikube będzie w stanie je pobrać, lub wykonać komendę `eval $(minikube docker-env)` a następnie zbudować obrazy do wersji podanej w definicjach obiektów k8s. 
+
 ### Obraz Nginx
 
 Opary jest na bazie obrazu `nginx:latest`. Nadpisuje domyślną konfigurację nginx stworzoną do projektu, a następnie udostępnia port 80 (http).
